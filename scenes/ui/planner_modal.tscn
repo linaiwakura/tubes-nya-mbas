@@ -1,0 +1,812 @@
+[gd_scene load_steps=21 format=3]
+
+[ext_resource type="Script" path="res://scripts/planner_modal.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/characters/pak_renald/pak_renald_talk.png" id="2_renald"]
+[ext_resource type="StyleBox" path="res://resources/styles/modal_white.tres" id="3_modal"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_yes.tres" id="4_btn_yes"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_yes_hover.tres" id="5_btn_yes_h"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_main.tres" id="6_btn_main"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_main_hover.tres" id="7_btn_main_h"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_no.tres" id="8_btn_no"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_no_hover.tres" id="9_btn_no_h"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_neutral.tres" id="10_btn_neutral"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_neutral_hover.tres" id="11_btn_neutral_h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sleep"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.486275, 0.227451, 0.929412, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.356863, 0.129412, 0.713726, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sleep_h"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.427451, 0.156863, 0.85098, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.356863, 0.129412, 0.713726, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rest"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.086275, 0.639216, 0.290196, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.086275, 0.396078, 0.203922, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rest_h"]
+content_margin_left = 12.0
+content_margin_top = 6.0
+content_margin_right = 12.0
+content_margin_bottom = 6.0
+bg_color = Color(0.082353, 0.501961, 0.239216, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.086275, 0.396078, 0.203922, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tut"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(1, 0.980392, 0.941176, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.145098, 0.388235, 0.921569, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_table_frame"]
+bg_color = Color(0.2, 0.255, 0.333, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.255, 0.333, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hdr"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(1, 1, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bottom"]
+content_margin_left = 38.0
+content_margin_top = 8.0
+content_margin_right = 26.0
+content_margin_bottom = 8.0
+bg_color = Color(1, 1, 1, 1)
+border_width_top = 2
+border_color = Color(0.2, 0.255, 0.333, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_subframe"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0.972549, 0.980392, 0.988235, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.58, 0.64, 0.72, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_skill_win"]
+content_margin_left = 16.0
+content_margin_top = 16.0
+content_margin_right = 16.0
+content_margin_bottom = 16.0
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.255, 0.333, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0.06, 0.09, 0.16, 0.16)
+shadow_size = 10
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_warn_win"]
+content_margin_left = 22.0
+content_margin_top = 22.0
+content_margin_right = 22.0
+content_margin_bottom = 22.0
+bg_color = Color(1, 0.992157, 0.968627, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.721569, 0.172549, 0.172549, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0.06, 0.09, 0.16, 0.16)
+shadow_size = 10
+shadow_offset = Vector2(0, 4)
+
+[node name="PlannerModal" type="Control"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_script")
+
+[node name="BG" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.905882, 0.937255, 0.976471, 1)
+
+[node name="MainVBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="BodyMargin" type="MarginContainer" parent="MainVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/margin_left = 76
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 76
+theme_override_constants/margin_bottom = 10
+
+[node name="BodyVBox" type="VBoxContainer" parent="MainVBox/BodyMargin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TopRow" type="HBoxContainer" parent="MainVBox/BodyMargin/BodyVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="WeekLabel" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TopRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.117647, 0.117647, 0.117647, 1)
+theme_override_font_sizes/font_size = 32
+text = "Week - 1"
+
+[node name="SleepFillBtn" type="Button" parent="MainVBox/BodyMargin/BodyVBox/TopRow"]
+custom_minimum_size = Vector2(175, 40)
+layout_mode = 2
+tooltip_text = "Isi otomatis slot kosong malam (23:00-05:00) dengan Tidur"
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/hover = SubResource("StyleBoxFlat_sleep_h")
+theme_override_styles/normal = SubResource("StyleBoxFlat_sleep")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_sleep_h")
+text = "Isi Tidur (23-05)"
+
+[node name="RestFillBtn" type="Button" parent="MainVBox/BodyMargin/BodyVBox/TopRow"]
+custom_minimum_size = Vector2(160, 40)
+layout_mode = 2
+tooltip_text = "Isi jeda kosong Senin-Kamis di sela/usai kuliah dengan Istirahat"
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/hover = SubResource("StyleBoxFlat_rest_h")
+theme_override_styles/normal = SubResource("StyleBoxFlat_rest")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rest_h")
+text = "Isi Jeda Kuliah"
+
+[node name="ClearBtn" type="Button" parent="MainVBox/BodyMargin/BodyVBox/TopRow"]
+custom_minimum_size = Vector2(124, 40)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+theme_override_styles/hover = ExtResource("9_btn_no_h")
+theme_override_styles/normal = ExtResource("8_btn_no")
+theme_override_styles/pressed = ExtResource("9_btn_no_h")
+text = "Reset Slot"
+
+[node name="CloseBtn" type="Button" parent="MainVBox/BodyMargin/BodyVBox/TopRow"]
+custom_minimum_size = Vector2(128, 40)
+layout_mode = 2
+focus_mode = 0
+theme_override_font_sizes/font_size = 16
+text = "Lihat Meja"
+
+[node name="EventBadgesBox" type="HBoxContainer" parent="MainVBox/BodyMargin/BodyVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TutBanner" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox"]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_tut")
+
+[node name="HBox" type="HBoxContainer" parent="MainVBox/BodyMargin/BodyVBox/TutBanner"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TutPortrait" type="TextureRect" parent="MainVBox/BodyMargin/BodyVBox/TutBanner/HBox"]
+custom_minimum_size = Vector2(56, 56)
+layout_mode = 2
+texture = ExtResource("2_renald")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextVBox" type="VBoxContainer" parent="MainVBox/BodyMargin/BodyVBox/TutBanner/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="TutTitle" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TutBanner/HBox/TextVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.113725, 0.305882, 0.847059, 1)
+theme_override_font_sizes/font_size = 17
+
+[node name="TutText" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TutBanner/HBox/TextVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.06, 0.09, 0.16, 1)
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+
+[node name="Btns" type="HBoxContainer" parent="MainVBox/BodyMargin/BodyVBox/TutBanner/HBox"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+
+[node name="TutSkipBtn" type="Button" parent="MainVBox/BodyMargin/BodyVBox/TutBanner/HBox/Btns"]
+custom_minimum_size = Vector2(136, 36)
+layout_mode = 2
+focus_mode = 0
+text = "Lewati Panduan"
+
+[node name="TutNextBtn" type="Button" parent="MainVBox/BodyMargin/BodyVBox/TutBanner/HBox/Btns"]
+custom_minimum_size = Vector2(108, 36)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_styles/hover = ExtResource("7_btn_main_h")
+theme_override_styles/normal = ExtResource("6_btn_main")
+theme_override_styles/pressed = ExtResource("7_btn_main_h")
+text = "Lanjut ▶"
+
+[node name="TableFrame" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_table_frame")
+
+[node name="TableVBox" type="VBoxContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="ColHeader" type="HBoxContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="TimeHeader" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader"]
+custom_minimum_size = Vector2(112, 40)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hdr")
+
+[node name="Label" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader/TimeHeader"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 20
+text = "time"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Day0" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hdr")
+
+[node name="Label" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader/Day0"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 20
+text = "Minggu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Day1" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hdr")
+
+[node name="Label" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader/Day1"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 20
+text = "Senin"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Day2" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hdr")
+
+[node name="Label" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader/Day2"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 20
+text = "Selasa"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Day3" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hdr")
+
+[node name="Label" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader/Day3"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 20
+text = "Rabu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Day4" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hdr")
+
+[node name="Label" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader/Day4"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 20
+text = "Kamis"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Day5" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hdr")
+
+[node name="Label" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader/Day5"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 20
+text = "Jumat"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Day6" type="PanelContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_hdr")
+
+[node name="Label" type="Label" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader/Day6"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 20
+text = "Sabtu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ScrollSpacer" type="ColorRect" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/ColHeader"]
+custom_minimum_size = Vector2(14, 40)
+layout_mode = 2
+color = Color(0.960784, 0.968627, 0.980392, 1)
+
+[node name="Scroll" type="ScrollContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 2
+
+[node name="Grid" type="GridContainer" parent="MainVBox/BodyMargin/BodyVBox/TableFrame/TableVBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_constants/h_separation = 0
+theme_override_constants/v_separation = 0
+columns = 8
+
+[node name="UnderTable" type="HBoxContainer" parent="MainVBox/BodyMargin/BodyVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="PhaseWarnLabel" type="Label" parent="MainVBox/BodyMargin/BodyVBox/UnderTable"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.06, 0.09, 0.16, 1)
+theme_override_font_sizes/font_size = 17
+vertical_alignment = 1
+
+[node name="SaveBtn" type="Button" parent="MainVBox/BodyMargin/BodyVBox/UnderTable"]
+custom_minimum_size = Vector2(220, 46)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/hover = ExtResource("5_btn_yes_h")
+theme_override_styles/normal = ExtResource("4_btn_yes")
+theme_override_styles/pressed = ExtResource("5_btn_yes_h")
+text = "Kunci Jadwal"
+
+[node name="BottomBar" type="PanelContainer" parent="MainVBox"]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bottom")
+
+[node name="HBox" type="HBoxContainer" parent="MainVBox/BottomBar"]
+layout_mode = 2
+theme_override_constants/separation = 32
+
+[node name="BarEnergy" type="Label" parent="MainVBox/BottomBar/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 25
+text = "Energy : 100"
+vertical_alignment = 1
+
+[node name="BarSanity" type="Label" parent="MainVBox/BottomBar/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 25
+text = "Sanity : 100"
+vertical_alignment = 1
+
+[node name="BarFocus" type="Label" parent="MainVBox/BottomBar/HBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 25
+text = "Focus : 100"
+vertical_alignment = 1
+
+[node name="Spacer" type="Control" parent="MainVBox/BottomBar/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SubFrame" type="PanelContainer" parent="MainVBox/BottomBar/HBox"]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_subframe")
+
+[node name="SubGroup" type="HBoxContainer" parent="MainVBox/BottomBar/HBox/SubFrame"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="BarIQ" type="Label" parent="MainVBox/BottomBar/HBox/SubFrame/SubGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 25
+text = "IQ : 0"
+vertical_alignment = 1
+
+[node name="BarEQ" type="Label" parent="MainVBox/BottomBar/HBox/SubFrame/SubGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 25
+text = "EQ : 0"
+vertical_alignment = 1
+
+[node name="BarSQ" type="Label" parent="MainVBox/BottomBar/HBox/SubFrame/SubGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 25
+text = "SQ : 0"
+vertical_alignment = 1
+
+[node name="BarLab" type="Label" parent="MainVBox/BottomBar/HBox/SubFrame/SubGroup"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 25
+text = "Lab : 0"
+vertical_alignment = 1
+
+[node name="SkillToggleBtn" type="Button" parent="MainVBox/BottomBar/HBox"]
+custom_minimum_size = Vector2(58, 44)
+layout_mode = 2
+tooltip_text = "Upgrade Skill Tambahan (Global XP)"
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/hover = ExtResource("7_btn_main_h")
+theme_override_styles/normal = ExtResource("6_btn_main")
+theme_override_styles/pressed = ExtResource("7_btn_main_h")
+text = "▲"
+
+[node name="PopupDimmer" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+color = Color(0.88, 0.92, 0.98, 0.58)
+
+[node name="ActionPopup" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -330.0
+offset_top = -255.0
+offset_right = 330.0
+offset_bottom = 255.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("3_modal")
+
+[node name="VBox" type="VBoxContainer" parent="ActionPopup"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TitleLabel" type="Label" parent="ActionPopup/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 28
+text = "Kamu mau ngapain?"
+
+[node name="CondLabel" type="Label" parent="ActionPopup/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.118, 0.161, 0.231, 1)
+theme_override_font_sizes/font_size = 17
+autowrap_mode = 3
+
+[node name="RowsBox" type="VBoxContainer" parent="ActionPopup/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="Footer" type="HBoxContainer" parent="ActionPopup/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ClearSelBtn" type="Button" parent="ActionPopup/VBox/Footer"]
+custom_minimum_size = Vector2(140, 46)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = ExtResource("9_btn_no_h")
+theme_override_styles/normal = ExtResource("8_btn_no")
+theme_override_styles/pressed = ExtResource("9_btn_no_h")
+text = "Kosongkan"
+
+[node name="Spacer" type="Control" parent="ActionPopup/VBox/Footer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CancelBtn" type="Button" parent="ActionPopup/VBox/Footer"]
+custom_minimum_size = Vector2(120, 46)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = ExtResource("11_btn_neutral_h")
+theme_override_styles/normal = ExtResource("10_btn_neutral")
+theme_override_styles/pressed = ExtResource("11_btn_neutral_h")
+text = "Batal"
+
+[node name="SubPopup" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -420.0
+offset_top = -280.0
+offset_right = 420.0
+offset_bottom = 280.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = ExtResource("3_modal")
+
+[node name="VBox" type="VBoxContainer" parent="SubPopup"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TitleLabel" type="Label" parent="SubPopup/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 28
+
+[node name="CondLabel" type="Label" parent="SubPopup/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.118, 0.161, 0.231, 1)
+theme_override_font_sizes/font_size = 17
+autowrap_mode = 3
+
+[node name="Scroll" type="ScrollContainer" parent="SubPopup/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SubList" type="VBoxContainer" parent="SubPopup/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 10
+
+[node name="Footer" type="HBoxContainer" parent="SubPopup/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BackBtn" type="Button" parent="SubPopup/VBox/Footer"]
+custom_minimum_size = Vector2(130, 46)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = ExtResource("11_btn_neutral_h")
+theme_override_styles/normal = ExtResource("10_btn_neutral")
+theme_override_styles/pressed = ExtResource("11_btn_neutral_h")
+text = "Kembali"
+
+[node name="SkillPopup" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -590.0
+offset_top = -475.0
+offset_right = -24.0
+offset_bottom = -78.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_skill_win")
+
+[node name="VBox" type="VBoxContainer" parent="SkillPopup"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Hdr" type="HBoxContainer" parent="SkillPopup/VBox"]
+layout_mode = 2
+
+[node name="XpLabel" type="Label" parent="SkillPopup/VBox/Hdr"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.066667, 0.066667, 0.066667, 1)
+theme_override_font_sizes/font_size = 20
+
+[node name="CloseBtn" type="Button" parent="SkillPopup/VBox/Hdr"]
+custom_minimum_size = Vector2(38, 34)
+layout_mode = 2
+focus_mode = 0
+text = "✕"
+
+[node name="Scroll" type="ScrollContainer" parent="SkillPopup/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SkillList" type="VBoxContainer" parent="SkillPopup/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="ConfirmSavePopup" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -310.0
+offset_top = -150.0
+offset_right = 310.0
+offset_bottom = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_warn_win")
+
+[node name="VBox" type="VBoxContainer" parent="ConfirmSavePopup"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TitleLabel" type="Label" parent="ConfirmSavePopup/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.721569, 0.172549, 0.172549, 1)
+theme_override_font_sizes/font_size = 24
+text = "Periksa Jadwal Dulu!"
+
+[node name="MsgLabel" type="Label" parent="ConfirmSavePopup/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.117647, 0.117647, 0.117647, 1)
+theme_override_font_sizes/font_size = 17
+autowrap_mode = 3
+
+[node name="Footer" type="HBoxContainer" parent="ConfirmSavePopup/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+
+[node name="FixBtn" type="Button" parent="ConfirmSavePopup/VBox/Footer"]
+custom_minimum_size = Vector2(150, 42)
+layout_mode = 2
+focus_mode = 0
+text = "Perbaiki Dulu"
+
+[node name="ForceBtn" type="Button" parent="ConfirmSavePopup/VBox/Footer"]
+custom_minimum_size = Vector2(190, 42)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_styles/hover = ExtResource("9_btn_no_h")
+theme_override_styles/normal = ExtResource("8_btn_no")
+theme_override_styles/pressed = ExtResource("9_btn_no_h")
+text = "Tetap Kunci Jadwal"

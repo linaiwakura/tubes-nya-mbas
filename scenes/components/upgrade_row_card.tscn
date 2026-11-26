@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="StyleBox" path="res://resources/styles/card_cream.tres" id="1_card"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_yes.tres" id="2_btn_yes"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_yes_hover.tres" id="3_btn_yes_h"]
+
+[node name="UpgradeRowCard" type="PanelContainer"]
+theme_override_styles/panel = ExtResource("1_card")
+
+[node name="HBox" type="HBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TextVBox" type="VBoxContainer" parent="HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="TitleLabel" type="Label" parent="HBox/TextVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.09, 0.11, 0.15, 1)
+theme_override_font_sizes/font_size = 19
+
+[node name="DescLabel" type="Label" parent="HBox/TextVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.22, 0.25, 0.3, 1)
+theme_override_font_sizes/font_size = 16
+autowrap_mode = 3
+
+[node name="ActionBtn" type="Button" parent="HBox"]
+custom_minimum_size = Vector2(170, 46)
+layout_mode = 2
+size_flags_vertical = 4
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = ExtResource("3_btn_yes_h")
+theme_override_styles/normal = ExtResource("2_btn_yes")
+theme_override_styles/pressed = ExtResource("3_btn_yes_h")
+text = "Upgrade"

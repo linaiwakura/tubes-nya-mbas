@@ -1,0 +1,252 @@
+[gd_scene load_steps=14 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/bg_kost_blur.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/filters/filter1_lighten.png" id="3_filter"]
+[ext_resource type="Texture2D" path="res://assets/ui/planner_desk.png" id="4_planner"]
+[ext_resource type="Texture2D" path="res://assets/ui/phone_bright.png" id="5_phone"]
+[ext_resource type="Texture2D" path="res://assets/ui/report_book.png" id="6_report"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_main.tres" id="7_btn_main"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_main_hover.tres" id="8_btn_main_h"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_yes.tres" id="9_btn_yes"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_yes_hover.tres" id="10_btn_yes_h"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_neutral.tres" id="11_btn_neutral"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_neutral_hover.tres" id="12_btn_neutral_h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_card"]
+content_margin_left = 32.0
+content_margin_top = 32.0
+content_margin_right = 32.0
+content_margin_bottom = 32.0
+bg_color = Color(1, 0.992157, 0.972549, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.255, 0.333, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+shadow_color = Color(0.06, 0.09, 0.16, 0.16)
+shadow_size = 10
+shadow_offset = Vector2(0, 4)
+
+[node name="MainMenu" type="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_script")
+
+[node name="BGColor" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.909804, 0.882353, 0.831373, 1)
+
+[node name="BGPhoto" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0.34)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="FilterWarm" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0.32)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_filter")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ArtPlanner" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 210.0
+offset_right = 660.0
+offset_bottom = 660.0
+mouse_filter = 2
+texture = ExtResource("4_planner")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ArtPhone" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 610.0
+offset_top = 180.0
+offset_right = 820.0
+offset_bottom = 500.0
+mouse_filter = 2
+texture = ExtResource("5_phone")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ArtReport" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 450.0
+offset_top = 520.0
+offset_right = 750.0
+offset_bottom = 950.0
+mouse_filter = 2
+texture = ExtResource("6_report")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MenuCard" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -880.0
+offset_top = -410.0
+offset_right = -110.0
+offset_bottom = 410.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_card")
+
+[node name="VBox" type="VBoxContainer" parent="MenuCard"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TitleLabel" type="Label" parent="MenuCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.117647, 0.117647, 0.117647, 1)
+theme_override_font_sizes/font_size = 56
+text = "TUBES"
+
+[node name="SubtitleLabel" type="Label" parent="MenuCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.290196, 0.333333, 0.407843, 1)
+theme_override_font_sizes/font_size = 20
+text = "Tugas Berserakan — Survival Kehidupan Kuliah 24 Jam"
+
+[node name="RecordsLabel" type="Label" parent="MenuCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.117647, 0.317647, 0.568627, 1)
+theme_override_font_sizes/font_size = 18
+text = "Rekor Story IPK: 0.00   |   Rekor Endless: 0 Minggu   |   Total Run: 0"
+
+[node name="CoinsLabel" type="Label" parent="MenuCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.105882, 0.368627, 0.223529, 1)
+theme_override_font_sizes/font_size = 19
+text = "Koin Semester Tersedia: 0 Koin"
+
+[node name="Sep" type="HSeparator" parent="MenuCard/VBox"]
+layout_mode = 2
+
+[node name="BtnTutorial" type="Button" parent="MenuCard/VBox"]
+custom_minimum_size = Vector2(160, 50)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/hover = ExtResource("8_btn_main_h")
+theme_override_styles/normal = ExtResource("7_btn_main")
+theme_override_styles/pressed = ExtResource("8_btn_main_h")
+text = "Story Mode + Tutorial (Minggu 0 - 15)"
+
+[node name="BtnStory" type="Button" parent="MenuCard/VBox"]
+custom_minimum_size = Vector2(160, 50)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/hover = ExtResource("8_btn_main_h")
+theme_override_styles/normal = ExtResource("7_btn_main")
+theme_override_styles/pressed = ExtResource("8_btn_main_h")
+text = "Story Mode Langsung (Minggu 1 - 15)"
+
+[node name="BtnEndless" type="Button" parent="MenuCard/VBox"]
+custom_minimum_size = Vector2(160, 50)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/hover = ExtResource("8_btn_main_h")
+theme_override_styles/normal = ExtResource("7_btn_main")
+theme_override_styles/pressed = ExtResource("8_btn_main_h")
+text = "Endless Mode — Semester Abadi (Gagal 5 Tugas = Tamat)"
+
+[node name="MetaRow" type="HBoxContainer" parent="MenuCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BtnShop" type="Button" parent="MenuCard/VBox/MetaRow"]
+custom_minimum_size = Vector2(160, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/hover = ExtResource("10_btn_yes_h")
+theme_override_styles/normal = ExtResource("9_btn_yes")
+theme_override_styles/pressed = ExtResource("10_btn_yes_h")
+text = "Upgrade Koin Semester"
+
+[node name="BtnNotes" type="Button" parent="MenuCard/VBox/MetaRow"]
+custom_minimum_size = Vector2(160, 50)
+layout_mode = 2
+size_flags_horizontal = 3
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 19
+theme_override_styles/hover = ExtResource("12_btn_neutral_h")
+theme_override_styles/normal = ExtResource("11_btn_neutral")
+theme_override_styles/pressed = ExtResource("12_btn_neutral_h")
+text = "Catatan Semester Lalu"
+
+[node name="VolRow" type="HBoxContainer" parent="MenuCard/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="VolLabel" type="Label" parent="MenuCard/VBox/VolRow"]
+custom_minimum_size = Vector2(205, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.09, 0.11, 0.15, 1)
+theme_override_font_sizes/font_size = 18
+text = "Volume Suara : 65%"
+
+[node name="VolSlider" type="HSlider" parent="MenuCard/VBox/VolRow"]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+size_flags_horizontal = 3
+value = 65.0
+
+[node name="CreditLabel" type="Label" parent="MenuCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.33, 0.41, 1)
+theme_override_font_sizes/font_size = 15
+text = "Party 15 — Universitas Ganesha  |  GIMAPP"
+horizontal_alignment = 1

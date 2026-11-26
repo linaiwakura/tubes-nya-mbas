@@ -1,0 +1,292 @@
+{
+  "tutorial_assignments": [
+    {
+      "id": "tut_mtk", "subject": "mtk", "title": "Matematika Tutorial",
+      "category": "tugas", "kind": "Tutorial", "spawn_week": 0, "duration": 1,
+      "description": "Silahkan kerjakan tugas yang saya berikan pada tautan berikut https//matematika_mudah_sekali.cin",
+      "note": "Masih tutorial easy sekali ini"
+    },
+    {
+      "id": "tut_fis", "subject": "fisika", "title": "Fisika Tutorial",
+      "category": "tugas", "kind": "Tutorial", "spawn_week": 0, "duration": 1,
+      "description": "Silahkan amati benda disekitar kalian lalu jelaskan fenomena fisika apa yang terjadi",
+      "note": "Kipas angin? Motor? Mobil? orang jalan?"
+    },
+    {
+      "id": "tut_kim", "subject": "kimia", "title": "Kimia Tutorial",
+      "category": "tugas", "kind": "Tutorial", "spawn_week": 0, "duration": 1,
+      "description": "Silahkan kalian ke dapur lalu amati 10 komposisi benda dan golongkan senyawa, unsur, atau campuran.",
+      "note": "Kecap, nasi, telor, bawang, minyak sedikit, masukin semua, campur adukan dalam wajan, dan jadilah nasgor. I LOVE NASGOR"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "mtk_t1", "subject": "mtk", "title": "Matematika Tugas 1",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 1, "duration": 2,
+      "description": "Silahkan kerjakan tugas berikut. Link https://Tugas_awal_tapi_banyak_banget.cin",
+      "note": "Matematika tiap tugas kenapa harus banyak banget soalnya"
+    },
+    {
+      "id": "mtk_t2", "subject": "mtk", "title": "Matematika Tugas 2",
+      "category": "tugas", "kind": "Sedang", "spawn_week": 7, "duration": 2,
+      "description": "Silahkan kerjakan tugas berikut. Link https://Tugas_soal_sedikit_tapi_bisa_buat_pria_dewasa_nangis.cin",
+      "note": "Giliran minta soal sedikit gak gini juga oy"
+    },
+    {
+      "id": "mtk_tubes", "subject": "mtk", "title": "Matematika Tugas Kelompok",
+      "category": "tugas", "kind": "Tubes", "spawn_week": 9, "duration": 3,
+      "description": "Tugas kelompok silahkan amati benda disekitar kalian dan rancang bentuk menggunakan penerapan kalkulus yang sudah dipelajari di kelas",
+      "note": "Semoga kelompok ku rajin dan tidak matil"
+    },
+    {
+      "id": "fis_t1", "subject": "fisika", "title": "Fisika Tugas 1",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 2, "duration": 2,
+      "description": "Klasifikasikan gerakan tiap benda berikut dan hitung kecepatannya",
+      "note": "Keju menggelinding, siapa coba yang mau menggelindingkan keju."
+    },
+    {
+      "id": "fis_t2", "subject": "fisika", "title": "Fisika Tugas 2",
+      "category": "tugas", "kind": "Sedang", "spawn_week": 6, "duration": 2,
+      "description": "Amati dua fenomena fisika di sekitarmu, dokumentasikan, lalu analisis.",
+      "note": "Fenomena pertama roda berputar. Fenomena kedua nasibku yang terus berputar."
+    },
+    {
+      "id": "fis_tubes", "subject": "fisika", "title": "Fisika Tugas Kelompok",
+      "category": "tugas", "kind": "Tubes", "spawn_week": 10, "duration": 3,
+      "description": "Amati fenomena fisika disekitar kalian dan jelaskan dalam bentuk laporan",
+      "note": "Hore tubes, tubes jaya-jaya-jaya."
+    },
+    {
+      "id": "kim_t1", "subject": "kimia", "title": "Kimia Tugas 1",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 1, "duration": 2,
+      "description": "Rangkum struktur atom dan tabel periodik. Tulis tangan, maksimal dua halaman.",
+      "note": "Seratus delapan belas unsur dalam dua halaman atau dua unsur dalam 108 halaman."
+    },
+    {
+      "id": "kim_t2", "subject": "kimia", "title": "Kimia Tugas 2",
+      "category": "tugas", "kind": "Sedang", "spawn_week": 4, "duration": 2,
+      "description": "Tuliskan struktur atom berdasarkan teori VSEPR",
+      "note": "Teori VESEPERRRRR"
+    },
+    {
+      "id": "kim_tubes", "subject": "kimia", "title": "Kimia Tugas Kelompok",
+      "category": "tugas", "kind": "Tubes", "spawn_week": 9, "duration": 3,
+      "description": "Silahkan buat masakan, lalu analisis proses memasak tersebut seperti mengamati proses dalam reaksi unsur.",
+      "note": "Tentu saja masak nasi goreng. I LOVE NASI GORENG"
+    },
+    {
+      "id": "bindo_t1", "subject": "bindo", "title": "B. Indo Tugas 1",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 1, "duration": 2,
+      "description": "Tulis esai satu halaman tentang hari pertamamu di kampus. Perhatikan ejaan.",
+      "note": "Hari pertamaku makan, kuliah, guliran malapetaka (doom scrolling), dan tidur"
+    },
+    {
+      "id": "bindo_t2", "subject": "bindo", "title": "B. Indo Tugas 2",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 4, "duration": 2,
+      "description": "Perbaiki 30 kalimat tidak efektif pada naskah terlampir.",
+      "note": "Naskahnya dipenuhi lebih dari 30 kalimat, aku merasa dibohongi"
+    },
+    {
+      "id": "bindo_t3", "subject": "bindo", "title": "B. Indo Tugas 3",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 6, "duration": 2,
+      "description": "Susun kerangka karangan untuk sebuah penelitian",
+      "note": "Aku mencium bau Tubes"
+    },
+    {
+      "id": "bindo_tubes", "subject": "bindo", "title": "B. Indo Tubes",
+      "category": "tubes", "kind": "Sedang", "spawn_week": 10, "duration": 4,
+      "description": "Susun kerangka yang kalian sudah buat menjadi penelitian lalu kirimkan laporannya",
+      "note": "Di grup tertulis empat nama. Di dokumen, satu orang yang mengetik."
+    },
+    {
+      "id": "bing_t1", "subject": "bing", "title": "B. Inggris Tugas 1",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 1, "duration": 2,
+      "description": "Write a self-introduction of at least 150 words. No Google Translate",
+      "note": "Kata andalan perkenalan, my name is “.....”"
+    },
+    {
+      "id": "bing_t2", "subject": "bing", "title": "B. Inggris Tugas 2",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 3, "duration": 2,
+      "description": "Record a two-minute voice note introducing your campus.",
+      "note": "Rekamannya hanya 2 menit, sayangnya kegiatan merekam bisa sampai 2 jam"
+    },
+    {
+      "id": "bing_t3", "subject": "bing", "title": "B. Inggris Tugas 3",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 5, "duration": 2,
+      "description": "Translate a three-page academic text from English into Indonesian",
+      "note": "“Pengaruh guliran malapetaka terhadap gen z”, apakah doom scrolling memang harus ditulis dengan makna literal"
+    },
+    {
+      "id": "bing_tubes", "subject": "bing", "title": "B. Inggris Tubes",
+      "category": "tubes", "kind": "Tubes", "spawn_week": 10, "duration": 4,
+      "description": "Debate: ‘Is homework necessary?’, all prepared material must be written down before the debate begins (your group is on the affirmative side)",
+      "note": "Aku harus membela hal yang paling ku benci, mungkin aku sudah cocok jadi politikus"
+    },
+    {
+      "id": "pkn_t1", "subject": "pkn", "title": "PKN Tugas 1",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 2, "duration": 3,
+      "description": "Rangkum hak dan kewajiban warga negara dalam UUD 1945.",
+      "note": "Hak: tidur. Kewajiban: tugas. Sepertinya pasal-pasalnya bertentangan."
+    },
+    {
+      "id": "pkn_t2", "subject": "pkn", "title": "PKN Tugas 2",
+      "category": "tugas", "kind": "Sedang", "spawn_week": 6, "duration": 3,
+      "description": "Tulis kelima sila Pancasila beserta satu contoh penerapannya di kehidupan kampus",
+      "note": "Sila kelima: keadilan sosial. Contoh penerapan: tugas dibagi rata. Kenyataannya, tidak"
+    },
+    {
+      "id": "pkn_tubes", "subject": "pkn", "title": "PKN Tubes",
+      "category": "tubes", "kind": "Tubes", "spawn_week": 11, "duration": 5,
+      "description": "Susun proposal dan laksanakan bakti sosial skala kecil bersama kelompok, lengkap dengan laporan dan dokumentasi",
+      "note": "Rapat pertama pertama yang mulai dibahas adalah konsumsi, pembahasan bakti sosial di kepinggirkan"
+    },
+    {
+      "id": "agama_t1", "subject": "agama", "title": "Agama Tugas 1",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 2, "duration": 3,
+      "description": "Tuliskan tiga nilai yang menurutmu paling penting bagi mahasiswa, lengkap dengan contoh penerapannya.",
+      "note": "Nilai pertama: sabar menghadapi teman matil. Nilai kedua: sabar menghadapi dosen. Nilai ketiga: sabar menunggu deadline mundur."
+    },
+    {
+      "id": "agama_t2", "subject": "agama", "title": "Agama Tugas 2",
+      "category": "tugas", "kind": "Sedang", "spawn_week": 5, "duration": 3,
+      "description": "Buat poster toleransi di lingkungan kampus: minimal tiga pesan inti dan satu contoh nyata.",
+      "note": "Toleransi yang kuamati. Dua orang berteman, walaupun cara makan bubur mereka tak sama"
+    },
+    {
+      "id": "agama_tubes", "subject": "agama", "title": "Agama Tubes",
+      "category": "tubes", "kind": "Tubes", "spawn_week": 11, "duration": 5,
+      "description": "Merancang dan melaksanakan kegiatan berbagi kecil bersama kelompok (misalnya donasi buku atau makanan), lengkap dengan proposal dan laporan",
+      "note": "Masalah terbesar, hal yang bisa kami bagi sekarang cuman stress"
+    },
+    {
+      "id": "labf_1", "subject": "lab_fisika", "title": "Lab Fisika Laprak 1",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 1, "duration": 1,
+      "description": "Laporan Praktikum Fisika Modul 1 (pengukuran dasar & ketidakpastian).",
+      "note": "Praktikum 3 jam hanya 1 SKS, tapi lapraknya berasa 4 SKS."
+    },
+    {
+      "id": "labk_1", "subject": "lab_kimia", "title": "Lab Kimia Laprak 1",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 2, "duration": 1,
+      "description": "Laporan Praktikum Kimia Modul 1 (keselamatan kerja & pengenalan larutan).",
+      "note": "Jas lab putih bersih masuk, keluar bau cuka."
+    },
+    {
+      "id": "labf_2", "subject": "lab_fisika", "title": "Lab Fisika Laprak 2",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 5, "duration": 1,
+      "description": "Laporan Praktikum Fisika Modul 2 (gerak lurus & percepatan gravitasi).",
+      "note": "Gravitasi menarik benda ke bawah, kasur menarik tubuhku lebih kuat."
+    },
+    {
+      "id": "labk_2", "subject": "lab_kimia", "title": "Lab Kimia Laprak 2",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 6, "duration": 1,
+      "description": "Laporan Praktikum Kimia Modul 2 (titrasi asam-basa).",
+      "note": "Kelebihan satu tetes langsung merah muda menyala."
+    },
+    {
+      "id": "labf_3", "subject": "lab_fisika", "title": "Lab Fisika Laprak 3",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 9, "duration": 1,
+      "description": "Laporan Praktikum Fisika Modul 3 (tumbukan & momentum).",
+      "note": "Yang bertumbukan bukan cuma kelereng, tapi jadwal deadline minggu ini."
+    },
+    {
+      "id": "labk_3", "subject": "lab_kimia", "title": "Lab Kimia Laprak 3",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 10, "duration": 1,
+      "description": "Laporan Praktikum Kimia Modul 3 (kesetimbangan & laju reaksi).",
+      "note": "Laju reaksiku melambat drastis di atas jam 11 malam."
+    },
+    {
+      "id": "labf_4", "subject": "lab_fisika", "title": "Lab Fisika Laprak 4",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 13, "duration": 1,
+      "description": "Laporan Praktikum Fisika Modul 4 (bandul matematis & osilasi).",
+      "note": "Laprak Fisika terakhir semester ini, bertahanlah tanganku!"
+    },
+    {
+      "id": "labk_4", "subject": "lab_kimia", "title": "Lab Kimia Laprak 4",
+      "category": "tugas", "kind": "Ringan", "spawn_week": 14, "duration": 1,
+      "description": "Laporan Praktikum Kimia Modul 4 (kalorimetri & termokimia).",
+      "note": "Laprak terakhir sebelum UAS! Akhirnya bebas dari tulis tangan!"
+    }
+  ],
+  "exams": [
+    {
+      "id": "kim_q1", "subject": "kimia", "title": "Kimia Kuis 1", "category": "kuis", "week": 3,
+      "description": "Petunjuk: Hafalkan golongan 1A sampai 8A",
+      "note": "Sayangnya yang aku hafal justru langkah-langkah membuat nasi goreng. I LOVE NASI GORENG"
+    },
+    {
+      "id": "fis_q1", "subject": "fisika", "title": "Fisika Kuis 1", "category": "kuis", "week": 4,
+      "description": "Bawa kalkulator, bukan ponsel.",
+      "note": "Bedanya apa? Dua-duanya bisa menghitung. Hanya satu yang menggoda untuk doom scrolling"
+    },
+    {
+      "id": "mtk_q1", "subject": "mtk", "title": "Matematika Kuis 1", "category": "kuis", "week": 5,
+      "description": "Jangan lupa belajar dari materi yang saya sampaikan",
+      "note": "Kenapa matematika umurnya sama kayak fisika, tapi kimia lebih muda. soalnya dipanggilnya matemati-Ka sama fis-Ka bukan matemati-Dek sama fisi-Dek"
+    },
+    {
+      "id": "mtk_uts", "subject": "mtk", "title": "Matematika UTS", "category": "uts", "week": 8,
+      "description": "Materi turunan",
+      "note": "Kalo gini ceritanya yang ada nilaiku yang turun bukan fungsi"
+    },
+    {
+      "id": "fis_uts", "subject": "fisika", "title": "Fisika UTS", "category": "uts", "week": 8,
+      "description": "Waktu terus berjalan, sementara pemahaman belum tentu bertambah. Lembar demi lembar telah dibaca, rumus demi rumus telah dihafalkan, dan malam-malam panjang telah dilewati. Namun, apakah semua itu cukup untuk menghadapi apa yang menanti di hadapan kalian?... (selanjutnya ada deskripsi puitis sepanjang 67 kalimat)",
+      "note": "Serem…."
+    },
+    {
+      "id": "kim_uts", "subject": "kimia", "title": "Kimia UTS", "category": "uts", "week": 8,
+      "description": "Tabel periodik disediakan.",
+      "note": "Tabelnya disediakan, sayangnya dia nggak mau menyediakan hatinya untukku"
+    },
+    {
+      "id": "bindo_uts", "subject": "bindo", "title": "B. Indo UTS", "category": "uts", "week": 8,
+      "description": "Materi: ejaan, kalimat efektif, dan paragraf",
+      "note": "Untung ujiannya di kertas, kalau tidak aku tidak bisa coret-coret tiap kalimatnya"
+    },
+    {
+      "id": "bing_uts", "subject": "bing", "title": "B. Inggris UTS", "category": "uts", "week": 8,
+      "description": "Part A: multiple choice. Part B: reading comprehension. Part C: write a short paragraph.",
+      "note": "Pertanyaan nya ada 3 bagian, aku cuma yakin di bagian penulisan nama"
+    },
+    {
+      "id": "pkn_uts", "subject": "pkn", "title": "PKN UTS", "category": "uts", "week": 8,
+      "description": "Materi: Pancasila, UUD 1945, hak dan kewajiban warga negara.",
+      "note": "Pasalnya banyak, ayatnya lebih banyak. Hafalanku cuma sampai nama bab nya"
+    },
+    {
+      "id": "agama_uts", "subject": "agama", "title": "Agama UTS", "category": "uts", "week": 8,
+      "description": "30 soal pilihan ganda dan dua soal uraian tentang penerapan nilai dalam kehidupan sehari-hari",
+      "note": "Materinya luas, hafalanku sempit. Tapi hatiku besar untuk menerima nilai"
+    },
+    {
+      "id": "kim_q2", "subject": "kimia", "title": "Kimia Kuis 2", "category": "kuis", "week": 9,
+      "description": "Pastikan persamaan reaksimu setara.",
+      "note": "Reaksinya harus setara. Tapi mengapa saat aku memberikan segalanya, aku gak mendapatkan reaksi yang aku inginkan."
+    },
+    {
+      "id": "mtk_q2", "subject": "mtk", "title": "Matematika Kuis 2", "category": "kuis", "week": 10,
+      "description": "Kalian boleh membawa hp dan bertanya ke AI selama pengerjaan kuis",
+      "note": "Glubb……"
+    },
+    {
+      "id": "fis_q2", "subject": "fisika", "title": "Fisika Kuis 2", "category": "kuis", "week": 11,
+      "description": "Energi tidak dapat dimusnahkan",
+      "note": "Energiku bisa. Terbukti sejak jam 8 pagi saat memulai perkuliahan."
+    },
+    {
+      "id": "mtk_uas", "subject": "mtk", "title": "Matematika UAS", "category": "uas", "week": 15,
+      "description": "Ini adalah soal terakhir yang bisa saya berikan ke kalian kecuali semester depan kalian dapat matkul yang bisa memungkinkan kita bertemu lagi",
+      "note": "12 kata terakhir tidak diperlukan bung"
+    },
+    {
+      "id": "fis_uas", "subject": "fisika", "title": "Fisika UAS", "category": "uas", "week": 15,
+      "description": "Materi, seluruh semester.",
+      "note": "Seluruh-luruhnya tupai melompat pasti akan jatuh tertarik ke bumi dengan kecepatan sekian lalu terdapat gaya…….(Majah yaping disini karena stress tak terkendali)"
+    },
+    {
+      "id": "kim_uas", "subject": "kimia", "title": "Kimia UAS", "category": "uas", "week": 15,
+      "description": "Bab 1 sampai 10. Harap berhati-hati dalam mengisi lembar jawaban.",
+      "note": "Ini bukan lab, memangnya jawabannya bisa meledak."
+    }
+  ]
+}
