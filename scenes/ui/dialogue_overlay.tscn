@@ -1,0 +1,496 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/dialogue_overlay.gd" id="1_script"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_main.tres" id="2_btn_main"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_main_hover.tres" id="3_btn_main_h"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_neutral.tres" id="4_btn_neutral"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_neutral_hover.tres" id="5_btn_neutral_h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_stage"]
+content_margin_left = 16.0
+content_margin_top = 8.0
+content_margin_right = 16.0
+content_margin_bottom = 8.0
+bg_color = Color(0.09, 0.11, 0.15, 0.84)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.886275, 0.909804, 0.941176, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_frosted_dialog"]
+content_margin_left = 80.0
+content_margin_top = 24.0
+content_margin_right = 80.0
+content_margin_bottom = 24.0
+bg_color = Color(0.95, 0.97, 0.99, 0.88)
+border_width_top = 2
+border_color = Color(0.65, 0.72, 0.82, 0.75)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_report_sheet"]
+content_margin_left = 36.0
+content_margin_top = 24.0
+content_margin_right = 36.0
+content_margin_bottom = 22.0
+bg_color = Color(0.976, 0.988, 1, 0.98)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.45, 0.56, 0.7, 0.9)
+corner_radius_top_left = 14
+corner_radius_top_right = 14
+corner_radius_bottom_right = 14
+corner_radius_bottom_left = 14
+shadow_color = Color(0.06, 0.09, 0.16, 0.14)
+shadow_size = 10
+shadow_offset = Vector2(0, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_report_bottom"]
+content_margin_left = 70.0
+content_margin_top = 24.0
+content_margin_right = 40.0
+content_margin_bottom = 24.0
+bg_color = Color(0.24, 0.28, 0.34, 0.96)
+border_width_top = 2
+border_color = Color(0.14, 0.17, 0.22, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cskip"]
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+bg_color = Color(0.2, 0.254902, 0.333333, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.117647, 0.117647, 0.117647, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="DialogueOverlay" type="Control"]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_script")
+
+[node name="BGImg" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="BGDim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.05, 0.07, 0.1, 0.22)
+
+[node name="PortraitLeft" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 80.0
+offset_top = 36.0
+offset_right = 760.0
+offset_bottom = 36.0
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PortraitRight" type="TextureRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -760.0
+offset_top = 36.0
+offset_right = -80.0
+offset_bottom = 36.0
+grow_horizontal = 0
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PortraitSolid" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 160.0
+offset_top = -690.0
+offset_right = 460.0
+offset_bottom = -320.0
+grow_vertical = 0
+color = Color(0.709804, 0.486275, 0.556863, 1)
+
+[node name="PortraitSolidLabel" type="Label" parent="PortraitSolid"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 26
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StagePanel" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 0
+offset_left = 36.0
+offset_top = 24.0
+offset_right = 580.0
+offset_bottom = 74.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_stage")
+
+[node name="StageLabel" type="Label" parent="StagePanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+theme_override_font_sizes/font_size = 18
+
+[node name="DialogBox" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -310.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_frosted_dialog")
+
+[node name="VBox" type="VBoxContainer" parent="DialogBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Hdr" type="HBoxContainer" parent="DialogBox/VBox"]
+layout_mode = 2
+
+[node name="SpeakerLabel" type="Label" parent="DialogBox/VBox/Hdr"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.06, 0.18, 0.34, 1)
+theme_override_font_sizes/font_size = 28
+
+[node name="StepLabel" type="Label" parent="DialogBox/VBox/Hdr"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28, 0.34, 0.42, 1)
+theme_override_font_sizes/font_size = 17
+
+[node name="BodyLabel" type="Label" parent="DialogBox/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.08, 0.1, 0.14, 1)
+theme_override_font_sizes/font_size = 22
+autowrap_mode = 3
+
+[node name="Footer" type="HBoxContainer" parent="DialogBox/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+
+[node name="SkipBtn" type="Button" parent="DialogBox/VBox/Footer"]
+custom_minimum_size = Vector2(138, 44)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = ExtResource("5_btn_neutral_h")
+theme_override_styles/normal = ExtResource("4_btn_neutral")
+theme_override_styles/pressed = ExtResource("5_btn_neutral_h")
+text = "Lewati >>"
+
+[node name="NextBtn" type="Button" parent="DialogBox/VBox/Footer"]
+custom_minimum_size = Vector2(168, 44)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = ExtResource("3_btn_main_h")
+theme_override_styles/normal = ExtResource("2_btn_main")
+theme_override_styles/pressed = ExtResource("3_btn_main_h")
+text = "Lanjut ▶"
+
+[node name="ReportRecapLayer" type="Control" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+
+[node name="ReportBG" type="ColorRect" parent="ReportRecapLayer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.91, 0.945, 0.98, 1)
+
+[node name="ReportSheet" type="PanelContainer" parent="ReportRecapLayer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 60.0
+offset_top = 28.0
+offset_right = -60.0
+offset_bottom = -325.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_report_sheet")
+
+[node name="VBox" type="VBoxContainer" parent="ReportRecapLayer/ReportSheet"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Hdr" type="HBoxContainer" parent="ReportRecapLayer/ReportSheet/VBox"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="ReportRecapLayer/ReportSheet/VBox/Hdr"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.06, 0.14, 0.28, 1)
+theme_override_font_sizes/font_size = 34
+text = "Rekap Nilai"
+
+[node name="IPKBadge" type="Label" parent="ReportRecapLayer/ReportSheet/VBox/Hdr"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.11, 0.34, 0.65, 1)
+theme_override_font_sizes/font_size = 30
+text = "IPK: 0.00"
+vertical_alignment = 1
+
+[node name="Sep" type="HSeparator" parent="ReportRecapLayer/ReportSheet/VBox"]
+layout_mode = 2
+
+[node name="RowsScroll" type="ScrollContainer" parent="ReportRecapLayer/ReportSheet/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="RowsVBox" type="VBoxContainer" parent="ReportRecapLayer/ReportSheet/VBox/RowsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="BottomSummary" type="MarginContainer" parent="ReportRecapLayer/ReportSheet/VBox"]
+layout_mode = 2
+theme_override_constants/margin_right = 380
+
+[node name="HBox" type="HBoxContainer" parent="ReportRecapLayer/ReportSheet/VBox/BottomSummary"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="SubtitleLabel" type="Label" parent="ReportRecapLayer/ReportSheet/VBox/BottomSummary/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.15, 0.22, 0.32, 1)
+theme_override_font_sizes/font_size = 22
+text = "Indeks Prestasi Kumulatif"
+vertical_alignment = 1
+
+[node name="BigGradeLabel" type="Label" parent="ReportRecapLayer/ReportSheet/VBox/BottomSummary/HBox"]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.08, 0.45, 0.24, 1)
+theme_override_font_sizes/font_size = 86
+text = "A"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="ReportBottomBar" type="PanelContainer" parent="ReportRecapLayer"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -310.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_report_bottom")
+
+[node name="ContentMargin" type="MarginContainer" parent="ReportRecapLayer/ReportBottomBar"]
+layout_mode = 2
+theme_override_constants/margin_right = 430
+
+[node name="VBox" type="VBoxContainer" parent="ReportRecapLayer/ReportBottomBar/ContentMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Hdr" type="HBoxContainer" parent="ReportRecapLayer/ReportBottomBar/ContentMargin/VBox"]
+layout_mode = 2
+
+[node name="ReportSpeakerLabel" type="Label" parent="ReportRecapLayer/ReportBottomBar/ContentMargin/VBox/Hdr"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "Majah"
+
+[node name="ReportStepLabel" type="Label" parent="ReportRecapLayer/ReportBottomBar/ContentMargin/VBox/Hdr"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.82, 0.9, 1)
+theme_override_font_sizes/font_size = 17
+
+[node name="ReportBodyLabel" type="Label" parent="ReportRecapLayer/ReportBottomBar/ContentMargin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0.96, 0.97, 0.99, 1)
+theme_override_font_sizes/font_size = 22
+autowrap_mode = 3
+
+[node name="Footer" type="HBoxContainer" parent="ReportRecapLayer/ReportBottomBar/ContentMargin/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+alignment = 2
+
+[node name="ReportSkipBtn" type="Button" parent="ReportRecapLayer/ReportBottomBar/ContentMargin/VBox/Footer"]
+custom_minimum_size = Vector2(138, 44)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = ExtResource("5_btn_neutral_h")
+theme_override_styles/normal = ExtResource("4_btn_neutral")
+theme_override_styles/pressed = ExtResource("5_btn_neutral_h")
+text = "Lewati >>"
+
+[node name="ReportNextBtn" type="Button" parent="ReportRecapLayer/ReportBottomBar/ContentMargin/VBox/Footer"]
+custom_minimum_size = Vector2(174, 44)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = ExtResource("3_btn_main_h")
+theme_override_styles/normal = ExtResource("2_btn_main")
+theme_override_styles/pressed = ExtResource("3_btn_main_h")
+text = "Lanjut ▶"
+
+[node name="PortraitCircle" type="TextureRect" parent="ReportRecapLayer"]
+visible = false
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -410.0
+offset_top = -375.0
+offset_right = -45.0
+offset_bottom = -10.0
+grow_horizontal = 0
+grow_vertical = 0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CenterPanel" type="VBoxContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.14
+anchor_top = 0.12
+anchor_right = 0.86
+anchor_bottom = 0.88
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 24
+alignment = 1
+
+[node name="SpacerTop" type="Control" parent="CenterPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CenterTitleLabel" type="Label" parent="CenterPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.972549, 0.980392, 0.988235, 1)
+theme_override_font_sizes/font_size = 68
+horizontal_alignment = 1
+
+[node name="CenterBodyLabel" type="Label" parent="CenterPanel"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.886275, 0.909804, 0.941176, 1)
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="SpacerBot" type="Control" parent="CenterPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CenterFooter" type="HBoxContainer" parent="CenterPanel"]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 2
+
+[node name="CenterStepLabel" type="Label" parent="CenterPanel/CenterFooter"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.580392, 0.639216, 0.721569, 1)
+theme_override_font_sizes/font_size = 16
+vertical_alignment = 1
+
+[node name="CenterSkipBtn" type="Button" parent="CenterPanel/CenterFooter"]
+custom_minimum_size = Vector2(130, 42)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = SubResource("StyleBoxFlat_cskip")
+theme_override_styles/normal = SubResource("StyleBoxFlat_cskip")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cskip")
+text = "Lewati >>"
+
+[node name="CenterNextBtn" type="Button" parent="CenterPanel/CenterFooter"]
+custom_minimum_size = Vector2(170, 42)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/hover = ExtResource("3_btn_main_h")
+theme_override_styles/normal = ExtResource("2_btn_main")
+theme_override_styles/pressed = ExtResource("3_btn_main_h")
+text = "Lanjut ▶"

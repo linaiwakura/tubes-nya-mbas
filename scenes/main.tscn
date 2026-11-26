@@ -1,0 +1,550 @@
+[gd_scene format=3 uid="uid://clhsansuxs63y"]
+
+[ext_resource type="Script" uid="uid://bw4hn6q0r3ics" path="res://scripts/main.gd" id="1_main"]
+[ext_resource type="Texture2D" uid="uid://bm5fvph185o68" path="res://assets/filters/filter1_lighten.png" id="2_f1"]
+[ext_resource type="Texture2D" uid="uid://cr2u7cygeg1wl" path="res://assets/filters/filter3_hard_light.png" id="3_f3"]
+[ext_resource type="Texture2D" uid="uid://d2m23bifmh0k0" path="res://assets/filters/bg3_overlay.png" id="4_bg3"]
+[ext_resource type="Texture2D" uid="uid://b05lcq02oun17" path="res://assets/ui/stats_hud.png" id="5_hud"]
+[ext_resource type="Texture2D" uid="uid://72qbn1sc8d1r" path="res://assets/ui/sanity_lvl1.png" id="6_san1"]
+[ext_resource type="Texture2D" uid="uid://dqb3f03f3agun" path="res://assets/ui/desk.png" id="7_desk"]
+[ext_resource type="Texture2D" uid="uid://bcvftt4oxgygx" path="res://assets/ui/planner_desk.png" id="8_planner"]
+[ext_resource type="Texture2D" uid="uid://r5lov55jgoli" path="res://assets/ui/phone_bright.png" id="9_phone"]
+[ext_resource type="Texture2D" uid="uid://cl2xlxt8lxwhl" path="res://assets/ui/report_book.png" id="10_report"]
+[ext_resource type="Texture2D" uid="uid://cnlrj7cblva5y" path="res://assets/backgrounds/bg_kost_phase1.png" id="11_kamar"]
+[ext_resource type="Texture2D" uid="uid://bpuydopaovtly" path="res://assets/characters/majah/majah_idle_1_home.png" id="12_majah"]
+[ext_resource type="PackedScene" path="res://scenes/ui/planner_modal.tscn" id="13_planner_ui"]
+[ext_resource type="PackedScene" uid="uid://6hnv513ry64" path="res://scenes/ui/main_menu.tscn" id="14_main_menu_ui"]
+[ext_resource type="PackedScene" path="res://scenes/ui/info_modal.tscn" id="15_info_modal_ui"]
+[ext_resource type="PackedScene" path="res://scenes/ui/dialogue_overlay.tscn" id="16_dialogue_ui"]
+[ext_resource type="Texture2D" uid="uid://bnkc5xkja6oy7" path="res://assets/ui/buttons/btn_pause.png" id="17_btn_pause"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_main.tres" id="18_btn_main"]
+[ext_resource type="StyleBox" path="res://resources/styles/btn_main_hover.tres" id="19_btn_main_h"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_topbar"]
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+bg_color = Color(0.968627, 0.94902, 0.905882, 0.96)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.2, 0.255, 0.333, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0.06, 0.09, 0.16, 0.15)
+shadow_size = 8
+shadow_offset = Vector2(0, 3)
+
+[node name="Main" type="Control" unique_id=582848000]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main")
+
+[node name="RoomBG" type="ColorRect" parent="." unique_id=391991112]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.901961, 0.87451, 0.827451, 1)
+
+[node name="RoomBGImg" type="TextureRect" parent="RoomBG" unique_id=294950103]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("11_kamar")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="RoomBGLabelBG" type="ColorRect" parent="RoomBG" unique_id=2087280681]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -140.0
+offset_top = -52.0
+offset_right = 140.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+color = Color(0.08, 0.1, 0.14, 0.72)
+
+[node name="RoomBGLabel" type="Label" parent="RoomBG" unique_id=213421463]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -132.0
+offset_top = -50.0
+offset_right = 132.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.98, 0.98, 0.99, 0.98)
+theme_override_font_sizes/font_size = 20
+text = "Lokasi: Kos"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MajahPlaceholder" type="ColorRect" parent="." unique_id=1695562843]
+layout_mode = 0
+offset_left = 1170.0
+offset_top = 35.0
+offset_right = 1890.0
+offset_bottom = 1120.0
+color = Color(1, 1, 1, 0)
+
+[node name="MajahSprite" type="TextureRect" parent="MajahPlaceholder" unique_id=226635899]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("12_majah")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="MajahStripBG" type="ColorRect" parent="MajahPlaceholder" unique_id=1935396619]
+visible = false
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -78.0
+grow_horizontal = 2
+grow_vertical = 0
+mouse_filter = 2
+color = Color(0.1, 0.12, 0.16, 0.88)
+
+[node name="MajahLabel" type="Label" parent="MajahPlaceholder" unique_id=850217041]
+visible = false
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = -76.0
+offset_right = -10.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(1, 1, 1, 0.98)
+theme_override_font_sizes/font_size = 22
+text = "MAJAH  |  Waras • Fokus"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SanityFilters" type="Control" parent="." unique_id=1261600350]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="FilterLighten" type="TextureRect" parent="SanityFilters" unique_id=1875683774]
+modulate = Color(1, 1, 1, 0.35)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_f1")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="FilterHardLight" type="TextureRect" parent="SanityFilters" unique_id=1908992404]
+visible = false
+modulate = Color(1, 1, 1, 0.5)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_f3")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="OverlayGloom" type="TextureRect" parent="SanityFilters" unique_id=1159431202]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_bg3")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="DeskGroup" type="Control" parent="." unique_id=2102857958]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DeskImg" type="TextureRect" parent="DeskGroup" unique_id=1516648556]
+layout_mode = 0
+offset_left = -280.0
+offset_top = 325.0
+offset_right = 1020.0
+offset_bottom = 1180.0
+mouse_filter = 2
+texture = ExtResource("7_desk")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlannerBtn" type="TextureButton" parent="DeskGroup" unique_id=124201626]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 385.0
+offset_right = 495.0
+offset_bottom = 865.0
+tooltip_text = "Klik untuk membuka Planner Jadwal Mingguan"
+texture_normal = ExtResource("8_planner")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="TasksDoneNote" type="Label" parent="DeskGroup/PlannerBtn" unique_id=280681446]
+layout_mode = 0
+offset_left = 348.0
+offset_top = 154.0
+offset_right = 426.0
+offset_bottom = 200.0
+theme_override_colors/font_color = Color(0.24, 0.19, 0.08, 1)
+theme_override_font_sizes/font_size = 26
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WeeksLeftNote" type="Label" parent="DeskGroup/PlannerBtn" unique_id=1874002020]
+layout_mode = 0
+offset_left = 372.0
+offset_top = 262.0
+offset_right = 454.0
+offset_bottom = 304.0
+theme_override_colors/font_color = Color(0.11, 0.19, 0.34, 1)
+theme_override_font_sizes/font_size = 22
+text = "15"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PhoneBtn" type="TextureButton" parent="DeskGroup" unique_id=978455610]
+layout_mode = 0
+offset_left = 610.0
+offset_top = 445.0
+offset_right = 880.0
+offset_bottom = 825.0
+tooltip_text = "Klik untuk melihat Daftar Tugas & Catatan Majah"
+texture_normal = ExtResource("9_phone")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="PhoneBadge" type="Label" parent="DeskGroup/PhoneBtn" unique_id=1995497546]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 205.0
+offset_right = 186.0
+offset_bottom = 268.0
+theme_override_colors/font_color = Color(0.06, 0.14, 0.25, 1)
+theme_override_font_sizes/font_size = 18
+text = "0 Tugas
+Aktif"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ReportBtn" type="TextureButton" parent="DeskGroup" unique_id=293748216]
+layout_mode = 0
+offset_left = 275.0
+offset_top = 845.0
+offset_right = 765.0
+offset_bottom = 1355.0
+tooltip_text = "Klik untuk membuka Rapor Nilai & Upgrade Skill"
+texture_normal = ExtResource("10_report")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="StatsHUD" type="Control" parent="." unique_id=1429969271]
+anchors_preset = 0
+offset_left = 10.0
+offset_top = 6.0
+offset_right = 740.0
+offset_bottom = 350.0
+mouse_filter = 2
+
+[node name="StatsFrame" type="TextureRect" parent="StatsHUD" unique_id=160872142]
+layout_mode = 0
+offset_right = 593.0
+offset_bottom = 334.0
+mouse_filter = 2
+texture = ExtResource("5_hud")
+
+[node name="SanityFace" type="TextureRect" parent="StatsHUD" unique_id=2017276948]
+layout_mode = 0
+offset_right = 593.0
+offset_bottom = 334.0
+mouse_filter = 2
+texture = ExtResource("6_san1")
+
+[node name="EnergyVal" type="Label" parent="StatsHUD" unique_id=680667605]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 60.0
+offset_right = 370.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_font_sizes/font_size = 28
+text = "100"
+vertical_alignment = 1
+
+[node name="SanityVal" type="Label" parent="StatsHUD" unique_id=545611922]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 130.0
+offset_right = 415.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_font_sizes/font_size = 26
+text = "100 (Waras)"
+vertical_alignment = 1
+
+[node name="FocusVal" type="Label" parent="StatsHUD" unique_id=933272142]
+layout_mode = 0
+offset_left = 152.0
+offset_top = 200.0
+offset_right = 415.0
+offset_bottom = 248.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_font_sizes/font_size = 26
+text = "100 (Fokus)"
+vertical_alignment = 1
+
+[node name="IQVal" type="Label" parent="StatsHUD" unique_id=268168792]
+layout_mode = 0
+offset_left = 536.0
+offset_top = 60.0
+offset_right = 700.0
+offset_bottom = 108.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_font_sizes/font_size = 28
+text = "0.0"
+vertical_alignment = 1
+
+[node name="EQVal" type="Label" parent="StatsHUD" unique_id=1776346448]
+layout_mode = 0
+offset_left = 536.0
+offset_top = 130.0
+offset_right = 700.0
+offset_bottom = 178.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_font_sizes/font_size = 28
+text = "0.0"
+vertical_alignment = 1
+
+[node name="SQVal" type="Label" parent="StatsHUD" unique_id=545708691]
+layout_mode = 0
+offset_left = 536.0
+offset_top = 200.0
+offset_right = 700.0
+offset_bottom = 248.0
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_font_sizes/font_size = 28
+text = "0.0"
+vertical_alignment = 1
+
+[node name="ExtraStatsBG" type="ColorRect" parent="StatsHUD" unique_id=1665596054]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 252.0
+offset_right = 606.0
+offset_bottom = 290.0
+mouse_filter = 2
+color = Color(0.97, 0.95, 0.91, 0.92)
+
+[node name="ExtraStats" type="Label" parent="StatsHUD" unique_id=1245720953]
+layout_mode = 0
+offset_left = 38.0
+offset_top = 255.0
+offset_right = 600.0
+offset_bottom = 287.0
+theme_override_colors/font_color = Color(0.18, 0.18, 0.18, 1)
+theme_override_font_sizes/font_size = 17
+text = "Keterampilan Lab: 0.0   |   Global XP: 0   |   IPK: 0.00"
+
+[node name="TopRightPanel" type="PanelContainer" parent="." unique_id=1611962437]
+layout_mode = 0
+offset_left = 625.0
+offset_top = 14.0
+offset_right = 1225.0
+offset_bottom = 206.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_topbar")
+
+[node name="VBox" type="VBoxContainer" parent="TopRightPanel" unique_id=803787942]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="WeekPhaseLabel" type="Label" parent="TopRightPanel/VBox" unique_id=1687134006]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12, 0.12, 0.12, 1)
+theme_override_font_sizes/font_size = 22
+text = "Minggu 1 / 15 — Masih Santai"
+
+[node name="ClockLabel" type="Label" parent="TopRightPanel/VBox" unique_id=1140917415]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.24, 0.34, 0.48, 1)
+theme_override_font_sizes/font_size = 19
+text = "Minggu, 00:00  (Fase Perencanaan)"
+
+[node name="ActivityLabel" type="Label" parent="TopRightPanel/VBox" unique_id=355979593]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.06, 0.09, 0.16, 1)
+theme_override_font_sizes/font_size = 18
+text = "Atur jadwal mingguan di Planner sebelum minggu dimulai."
+
+[node name="DeltaLabel" type="Label" parent="TopRightPanel/VBox" unique_id=429640206]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.118, 0.161, 0.231, 1)
+theme_override_font_sizes/font_size = 16
+text = "Klik Planner di meja atau tombol 'Atur Jadwal'."
+
+[node name="PlanControls" type="HBoxContainer" parent="TopRightPanel/VBox" unique_id=1669048332]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="OpenPlannerBtn" type="Button" parent="TopRightPanel/VBox/PlanControls" unique_id=176343348]
+custom_minimum_size = Vector2(130, 38)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = ExtResource("18_btn_main")
+theme_override_styles/pressed = ExtResource("19_btn_main_h")
+theme_override_styles/hover = ExtResource("19_btn_main_h")
+text = "Atur Jadwal"
+
+[node name="OpenTasksBtn" type="Button" parent="TopRightPanel/VBox/PlanControls" unique_id=44749657]
+custom_minimum_size = Vector2(112, 38)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Tugas (0)"
+
+[node name="OpenReportBtn" type="Button" parent="TopRightPanel/VBox/PlanControls" unique_id=796852765]
+custom_minimum_size = Vector2(190, 38)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Rapor & Skill (0 XP)"
+
+[node name="MenuBtn" type="Button" parent="TopRightPanel/VBox/PlanControls" unique_id=1574868851]
+custom_minimum_size = Vector2(82, 38)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Menu"
+
+[node name="ExecControls" type="HBoxContainer" parent="TopRightPanel/VBox" unique_id=817186247]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PauseExecBtn" type="Button" parent="TopRightPanel/VBox/ExecControls" unique_id=2006475392]
+custom_minimum_size = Vector2(95, 38)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "Pause"
+icon = ExtResource("17_btn_pause")
+expand_icon = true
+
+[node name="Speed1xBtn" type="Button" parent="TopRightPanel/VBox/ExecControls" unique_id=1233087063]
+custom_minimum_size = Vector2(62, 38)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "1x"
+
+[node name="Speed2xBtn" type="Button" parent="TopRightPanel/VBox/ExecControls" unique_id=1156359677]
+custom_minimum_size = Vector2(62, 38)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "2x"
+
+[node name="Speed4xBtn" type="Button" parent="TopRightPanel/VBox/ExecControls" unique_id=2128632251]
+custom_minimum_size = Vector2(62, 38)
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "4x"
+
+[node name="SkipWeekBtn" type="Button" parent="TopRightPanel/VBox/ExecControls" unique_id=1802245456]
+custom_minimum_size = Vector2(155, 38)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 15
+theme_override_styles/normal = ExtResource("18_btn_main")
+theme_override_styles/pressed = ExtResource("19_btn_main_h")
+theme_override_styles/hover = ExtResource("19_btn_main_h")
+text = "Skip Minggu >>"
+
+[node name="ExecProgressBar" type="ProgressBar" parent="TopRightPanel/VBox" unique_id=881719184]
+visible = false
+custom_minimum_size = Vector2(0, 14)
+layout_mode = 2
+max_value = 168.0
+show_percentage = false
+
+[node name="FloatingLayer" type="Control" parent="." unique_id=52556041]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ModalLayer" type="Control" parent="." unique_id=1638832950]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PlannerModal" parent="ModalLayer" unique_id=1260814411 instance=ExtResource("13_planner_ui")]
+
+[node name="MainMenu" parent="ModalLayer" unique_id=1840448090 instance=ExtResource("14_main_menu_ui")]
+layout_mode = 1
+
+[node name="InfoModal" parent="ModalLayer" unique_id=789163674 instance=ExtResource("15_info_modal_ui")]
+
+[node name="DialogueOverlay" parent="ModalLayer" unique_id=445358207 instance=ExtResource("16_dialogue_ui")]

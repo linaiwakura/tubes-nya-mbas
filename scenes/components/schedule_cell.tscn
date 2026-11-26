@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="StyleBox" path="res://resources/styles/slot_empty.tres" id="1_slot"]
+
+[node name="ScheduleCell" type="PanelContainer"]
+custom_minimum_size = Vector2(0, 36)
+size_flags_horizontal = 3
+mouse_filter = 1
+theme_override_styles/panel = ExtResource("1_slot")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.117647, 0.117647, 0.117647, 1)
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true

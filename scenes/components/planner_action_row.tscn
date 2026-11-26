@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[node name="PlannerActionRow" type="HBoxContainer"]
+theme_override_constants/separation = 18
+
+[node name="PickBtn" type="Button" parent="."]
+custom_minimum_size = Vector2(210, 48)
+layout_mode = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_hover_color = Color(1, 1, 1, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 22
+text = "Belajar"
+
+[node name="StatLabel" type="Label" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.09, 0.11, 0.15, 1)
+theme_override_font_sizes/font_size = 22
+text = "E:-10   S:-5   F:-5"
+vertical_alignment = 1

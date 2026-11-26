@@ -1,0 +1,228 @@
+{
+  "tutorial_step6_energy_warn": "Lihat garis prediksi ini. Kalau masuk zona merah, Majah kehabisan Energi di jam itu. Selipkan Tidur atau Istirahat sebelum jam itu.",
+  "tutorial_intro": [
+    {
+      "speaker": "Narator", "location": "Kos", "scene_mode": "cutscene",
+      "bg_override": "res://assets/cutscenes/cutscene_1_0.png", "hide_portrait": true,
+      "bgm": "cutscene", "sfx": "alarm",
+      "stage_note": "Kalender: Masa Orientasi — Kos",
+      "text": "[Alarm pagi berbunyi lalu dimatikan. Cahaya pagi menembus jendela kamar kos yang tenang, dengan kalender di meja bertuliskan: 'Masa Orientasi'.]"
+    },
+    {
+      "speaker": "Majah", "location": "Kos", "scene_mode": "cutscene",
+      "bg_override": "res://assets/cutscenes/cutscene_1_1.png", "hide_portrait": true,
+      "stage_note": "Scene 1 — Kos Majah",
+      "text": "Hoamm, akhirnya aku bisa merasakan jadi mahasiswa juga. Semester satu tugas pasti sedikit dan bisa tidur cukup, jadi aku bisa banyak nongkrong sama teman-teman baru"
+    },
+    {
+      "speaker": "Narator", "location": "Kos", "scene_mode": "cutscene",
+      "bg_override": "res://assets/cutscenes/cutscene_1_1.png", "hide_portrait": true,
+      "stage_note": "Scene 1 — Kos Majah",
+      "text": "Sayangnya kalimat terakhir dari majah bakal jadi harapan doang disini"
+    },
+    {
+      "speaker": "TUBES", "location": "Kos", "scene_mode": "title",
+      "bg_override": "res://assets/backgrounds/bg_kost_blur.png",
+      "stage_note": "Minggu 0 — Masa Orientasi",
+      "text": "Tubes = Tugas Berserakan"
+    },
+    {
+      "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "normal",
+      "left_char": "Pak Renald", "left_expr": "talk",
+      "right_char": "Majah", "right_expr": "idle",
+      "stage_note": "Scene 2 — Ruang Kelas Bimbingan Pak Renald",
+      "text": "Selamat datang di Universitas Ganesha, Saya Renald akan menjadi dosen pembimbing kalian"
+    },
+    {
+      "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "normal",
+      "left_char": "Pak Renald", "left_expr": "laugh",
+      "right_char": "Majah", "right_expr": "idle",
+      "text": "Tenang di minggu orientasi ini gak bakal ada tugas dan jadwal yang perlu kalian kerjakan, jadi kalian bisa santai dulu"
+    },
+    {
+      "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "normal",
+      "left_char": "Pak Renald", "left_expr": "talk",
+      "right_char": "Majah", "right_expr": "idle",
+      "text": "Tapi bapak ingin mengingatkan waktu kalian sehari 24 jam. Waktu itu berlaku untuk semua orang, tak terkecuali Bapak, Einstein, Newton, dan lainnya."
+    },
+    {
+      "speaker": "Majah", "location": "Kelas", "scene_mode": "normal",
+      "left_char": "Pak Renald", "left_expr": "idle",
+      "right_char": "Majah", "right_expr": "laugh",
+      "text": "Berarti kita bisa jadi seperti Einstein dong kalo waktunya sama"
+    },
+    {
+      "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "normal",
+      "left_char": "Pak Renald", "left_expr": "talk",
+      "right_char": "Majah", "right_expr": "idle",
+      "text": "yak betul, tapi sayangnya Einstein dan Newton gak punya 9 mata kuliah. Ayok, bapak tunjukan cara mengaturnya"
+    }
+  ],
+  "tutorial_planner_steps": [
+    {
+      "id": "jadwal",
+      "title": "Langkah 1 — Pengenalan Jadwal",
+      "text": "Pak Renald: \"Ini adalah jadwal kalian dari Senin-Sabtu, bapak menyarankan waktu minggu kalian untuk istirahat dan mengatur jadwal. Kotak merah itu jadwal kuliah (terkunci), abu-abu itu waktu berangkat dan pulang, dan kotak putih adalah jadwal bebas. Utamakan kesehatan kalian!\""
+    },
+    {
+      "id": "tigabar",
+      "title": "Langkah 2 — Tiga Bar Utama",
+      "text": "Pak Renald: \"Perhatikan tiga bar di pojok kiri: Energi, Kewarasan, dan Fokus — semuanya mulai dari 100. Setiap 1 jam belajar, nugas, atau kuliah, Energi turun 10, Kewarasan dan Fokus turun 5. Di bawah 60 kalian Lelah/Terdistraksi; di 40 ke bawah kalian Kena Mental dan Gagal Fokus — percaya bapak nilai kalian pasti hancur.\""
+    },
+    {
+      "id": "istirahat_tidur",
+      "title": "Langkah 3 — Opsi Istirahat dan Tidur",
+      "text": "Pak Renald: \"Sekarang mulai dari yang paling sering dilupakan mahasiswa: tidur. Pilih kotak putih (misal Senin–Selasa 23:00–05:00) lalu pilih Tidur (+12 Energy), dan selipkan Istirahat (+10 Sanity & Fokus) di sela jadwal kuliah. (Bisa pakai tombol Isi Tidur / Isi Jeda Kuliah juga.)\""
+    },
+    {
+      "id": "belajar",
+      "title": "Langkah 4 — Opsi Belajar (IQ / EQ / SQ)",
+      "text": "Pak Renald: \"Belajar memberi tambahan substat dan XP untuk upgrade skill. IQ (MTK, Fisika, Kimia) juga memberi +0.25 Keterampilan; EQ untuk bahasa; SQ untuk Agama & PKN. Taruh jadwal Belajar di Selasa 19:00–21:00 lalu pilih IQ!\""
+    },
+    {
+      "id": "tugas",
+      "title": "Langkah 5 — Kartu Tugas Tutorial",
+      "text": "Pak Renald: \"Cicil tugas agar tidak kewalahan nanti. Taruh jadwal Nugas di kotak putih (misal Rabu 19:00–22:00) untuk Tugas Tutorial Matematika, Fisika, dan Kimia (kecepatan awal 5 poin/jam). Pastikan ke-3 Tugas Tutorial mencapai 100%!\""
+    },
+    {
+      "id": "kunci",
+      "title": "Langkah 7 — Kunci Jadwal",
+      "text": "Pak Renald: \"Sisanya terserah kamu. Kalau semua progress Tugas Tutorial sudah diprediksi mencapai 100%, tombol Kunci Jadwal di pojok kanan bawah akan aktif — tekan untuk menjalankan simulasi!\""
+    }
+  ],
+  "tutorial_recap": [
+    {
+      "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "normal",
+      "left_char": "Pak Renald", "left_expr": "talk",
+      "right_char": "Majah", "right_expr": "idle",
+      "stage_note": "Rekap Masa Orientasi — Setelah Fase Eksekusi",
+      "text": "Lihat Exp yang sudah didapat setelah menyelesaikan satu minggu sudah cukup untuk menaikan stats"
+    },
+    {
+      "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "normal",
+      "left_char": "Pak Renald", "left_expr": "talk",
+      "right_char": "Majah", "right_expr": "idle",
+      "text": "Ingat level dari setiap stats akan membantu kalian mengerjakan tugas dan akan menjadi acuan untuk setiap penilaian"
+    },
+    {
+      "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "normal",
+      "left_char": "Pak Renald", "left_expr": "laugh",
+      "right_char": "Majah", "right_expr": "laugh",
+      "text": "Jangan lupa setelah ini adalah jadwal perkenalan lab, semangat untuk semua ya"
+    }
+  ],
+  "tutorial_lab": [
+    {
+      "speaker": "Kak Nadia", "location": "Laboratorium", "scene_mode": "normal",
+      "bgm": "lab",
+      "left_char": "Kak Nadia", "left_expr": "talk",
+      "right_char": "Majah", "right_expr": "idle_lab",
+      "stage_note": "Tutorial Lab — Ruang Laboratorium",
+      "text": "Halo semua! Aku Nadia, aku bakal jadi asisten kalian untuk satu semester kedepan. Di sini aku bakal ngejelasin bagaimana sistem lab bekerja"
+    },
+    {
+      "speaker": "Kak Nadia", "location": "Laboratorium", "scene_mode": "normal",
+      "left_char": "Kak Nadia", "left_expr": "talk",
+      "right_char": "Majah", "right_expr": "idle_lab",
+      "text": "Laboratorium terbagi menjadi dua lab fisika dan lab kimia dan dalam satu minggu hanya ada satu jadwal lab"
+    },
+    {
+      "speaker": "Kak Nadia", "location": "Laboratorium", "scene_mode": "normal",
+      "left_char": "Kak Nadia", "left_expr": "idle",
+      "right_char": "Majah", "right_expr": "idle_lab",
+      "text": "Jadi, kedua jadwal lab akan bertukar secara bergantian setiap minggunya"
+    },
+    {
+      "speaker": "Majah", "location": "Laboratorium", "scene_mode": "normal",
+      "left_char": "Kak Nadia", "left_expr": "idle",
+      "right_char": "Majah", "right_expr": "awkward_lab",
+      "text": "Jadi, perbedaannya itu doang dibanding matkul lain"
+    },
+    {
+      "speaker": "Kak Nadia", "location": "Laboratorium", "scene_mode": "normal",
+      "left_char": "Kak Nadia", "left_expr": "smirk",
+      "right_char": "Majah", "right_expr": "awkward_lab",
+      "text": "Eits, jangan salah laboratorium dinilai dari keterampilan kalian dalam pengerjaannya dan setiap laboratorium selesai kalian harus mengerjakan laporan praktikum (LAPRAK)"
+    },
+    {
+      "speaker": "Kak Nadia", "location": "Laboratorium", "scene_mode": "normal",
+      "left_char": "Kak Nadia", "left_expr": "talk",
+      "right_char": "Majah", "right_expr": "idle_lab",
+      "text": "Keterampilan didapat dari praktikum laboratorium dan pengerjaan LAPRAK (serta sedikit limpahan saat belajar IQ)"
+    },
+    {
+      "speaker": "Kak Nadia", "location": "Laboratorium", "scene_mode": "normal",
+      "left_char": "Kak Nadia", "left_expr": "laugh",
+      "right_char": "Majah", "right_expr": "laugh",
+      "text": "Oh iya jangan lupa praktikum memakan waktu 3 jam walau hanya 1 SKS jadi jangan lupa istirahat dulu sebelum praktikum. Semangat yah untuk praktikum dan kuliah kalian minggu depan"
+    }
+  ],
+  "midterm": {
+    "A": [
+      { "speaker": "Majah", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/majah/majah_rekap_a.png", "stage_note": "Minggu 9 (Pasca-UTS) — Rekap Nilai UTS", "text": "Wih, ternyata begadang dan nyicil tugas ada hasilnya juga. Aku kira bakal tumbang sebelum UTS" },
+      { "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/pak_renald/pak_renald_rekap_a.png", "text": "Bagus, Majah. Pertahankan ritmenya. Tapi ingat, nilai A di UTS bukan tiket gratis buat malas. Mulai selanjutnya deadline Tubes mulai berdatangan." }
+    ],
+    "B": [
+      { "speaker": "Majah", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/majah/majah_rekap_bc.png", "stage_note": "Minggu 9 (Pasca-UTS) — Rekap Nilai UTS", "text": "Lumayanlah B. Aman buat napas sebentar, walau beberapa soal tadi bikin kepalaku muter." },
+      { "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/pak_renald/pak_renald_rekap_bc.png", "text": "Nilai B itu fondasi yang cukup aman. Sekarang perhatikan jadwalmu. Setelah ini kamu dituntut untuk memiliki manajemen waktu yang lebih rapi, terutama untuk kerja kelompok" }
+    ],
+    "C": [
+      { "speaker": "Majah", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/majah/majah_rekap_bc.png", "stage_note": "Minggu 9 (Pasca-UTS) — Rekap Nilai UTS", "text": "C... Ya sudah lah ya, yang penting nggak merah. Semoga masih bisa balas di UAS" },
+      { "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/pak_renald/pak_renald_rekap_bc.png", "text": "C masih bisa diselamatkan, asalkan kamu berhenti menunda dan mulai menyusun strategi belajar sesuai kelemahanmu." }
+    ],
+    "D": [
+      { "speaker": "Majah", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/majah/majah_rekap_d.png", "stage_note": "Minggu 9 (Pasca-UTS) — Rekap Nilai UTS", "text": "Tarik napas, buka nilai…." },
+      { "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/pak_renald/pak_renald_rekap_d.png", "text": "Jangan menyerah dulu. Evaluasi jadwalmu. Terlalu banyak begadang atau mengabaikan istirahat justru bikin progresmu makin seret" }
+    ]
+  },
+  "final_uas": {
+    "A": [
+      { "speaker": "Majah", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/majah/majah_rekap_a.png", "stage_note": "Akhir Semester — Hasil UAS & IPK Akhir", "text": "Akhirnya beres juga UAS-nya! Nggak nyangka bisa bertahan sampai akhir dengan kondisi masih waras." },
+      { "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/pak_renald/pak_renald_rekap_a.png", "text": "Luar biasa, Majah. Kamu membuktikan bahwa konsistensi jauh lebih bagus daripada kebut semalam." }
+    ],
+    "B": [
+      { "speaker": "Majah", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/majah/majah_rekap_bc.png", "stage_note": "Akhir Semester — Hasil UAS & IPK Akhir", "text": "Akhirnya beres juga UAS-nya! Walau sempat keteteran di beberapa minggu Tubes, nilainya masih cukup aman." },
+      { "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/pak_renald/pak_renald_rekap_bc.png", "text": "Hasil B sudah cukup solid, Majah. Tinggal rapikan manajemen energi di semester berikutnya." }
+    ],
+    "C": [
+      { "speaker": "Majah", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/majah/majah_rekap_bc.png", "stage_note": "Akhir Semester — Hasil UAS & IPK Akhir", "text": "Capek banget rasanya, aku gagal balas di UAS" },
+      { "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/pak_renald/pak_renald_rekap_bc.png", "text": "Bertahan sampai garis akhir tetap layak diapresiasi. Pelajari pola jadwal yang bikin kamu kewalahan supaya semester depan bisa lebih terarah" }
+    ],
+    "D": [
+      { "speaker": "Majah", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/majah/majah_rekap_d.png", "stage_note": "Akhir Semester — Hasil UAS & IPK Akhir", "text": "D lagi, gila semester ini" },
+      { "speaker": "Pak Renald", "location": "Kelas", "scene_mode": "report_react", "hide_portrait": true, "recap_portrait": "res://assets/characters/pak_renald/pak_renald_rekap_d.png", "text": "Hasil ini memang pahit, tapi bukan akhir segalanya. Jadikan evaluasi untuk memperbaiki cara mengatur waktu, istirahat, dan prioritas sejak awal minggu" }
+    ]
+  },
+  "credits": [
+    {
+      "speaker": "Credit", "location": "Kos", "scene_mode": "credit",
+      "bg_override": "res://assets/backgrounds/bg_kost_blur.png",
+      "text": "hey, lihat dirimu sejenak\n\nJauhkan pikiranmu dari semua notifikasi media sosial yang mengganggumu\nJauhkan pikiranmu dari semua pikiran tentang berbagai hal yang belum selesai\nJauhkan pikiranmu dari semua pikiran tentang berbagai hal yang ingin kau capai"
+    },
+    {
+      "speaker": "Credit", "location": "Kos", "scene_mode": "credit",
+      "bg_override": "res://assets/backgrounds/bg_kost_blur.png",
+      "text": "Tanyakan pada dirimu sudah sejauh apa kau berlari\nwalau tidak pada garis start yang sama\n\nSejauh apa yang kau capai\nmeski tidak semegah yang dimiliki mereka yang disana"
+    },
+    {
+      "speaker": "Credit", "location": "Kos", "scene_mode": "credit",
+      "bg_override": "res://assets/backgrounds/bg_kost_blur.png",
+      "text": "Sekarang tanyakan pada dirimu, Apakah kau masih terus ingin berlari\nAtau mungkin kau berjalan karena tanjakan yang curam\nAtau mungkin kau mendaki karena bukit yang curam\nAtau mungkin kau menyelam karena lautan yang dalam\n\nApapun yang kau lakukan, kau terus bergerak\nEntah cepat, entah pelan, entah tak terlihat,\nselama kamu belum sepenuhnya berhenti, gerak kecil itu tetaplah gerak."
+    },
+    {
+      "speaker": "Credit", "location": "Kos", "scene_mode": "credit",
+      "bg_override": "res://assets/backgrounds/bg_kost_blur.png",
+      "text": "Sudah sejauh apa yang kau capai hari ini\nMungkin tidak sampai pada telinga orang\n\nTidak ada yang tahu berapa banyak malam yang kau habiskan dengan mata perih\nSeberapa banyak rencana yang kau susun ulang dalam diam\nSeberapa kali kamu menenangkan diri sendiri sendirian di tengah ruangan yang sunyi\n\nDunia mungkin tidak pernah mendengar gema dari perjuanganmu\nTapi kamu mendengarnya. Tubuhmu merasakannya.\nDan setiap tugas yang telah kamu kerjakan adalah saksi bisu bahwa kamu tidak pernah kalah"
+    },
+    {
+      "speaker": "Credit", "location": "Kos", "scene_mode": "credit",
+      "bg_override": "res://assets/backgrounds/bg_kost_blur.png",
+      "text": "Thanks To\n\nParty 15\nOur Mentor\nGIMAPP\nand others"
+    },
+    {
+      "speaker": "Credit", "location": "Kos", "scene_mode": "credit",
+      "bg_override": "res://assets/backgrounds/bg_kost_blur.png",
+      "text": "Pada akhirnya tidak ada pahlawan yang sempurna di cerita ini\nHanya ada orang yang berdamai dengan 24 jam yang mereka miliki\n\nKalau hari ini kamu merasa gagal dan tertinggal, ingatlah bahwa sekadar bertahan sampai titik ini menuntut keberanian yang tidak kecil.\n\nTerima kasih sudah bertahan sampai sejauh ini. Walau lelah, walau perih, walau sering kali terasa sia-sia.\nSetidaknya kamu masih di sini, membawa cerita yang tidak semua orang sanggup jalani."
+    }
+  ]
+}

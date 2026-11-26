@@ -1,0 +1,152 @@
+{
+  "subjects": {
+    "mtk": {
+      "name": "Matematika",
+      "short": "MTK",
+      "substat": "IQ",
+      "sks": 4,
+      "weights": { "tugas": 0.15, "kuis": 0.25, "uts": 0.30, "uas": 0.30 }
+    },
+    "fisika": {
+      "name": "Fisika",
+      "short": "Fisika",
+      "substat": "IQ",
+      "sks": 3,
+      "weights": { "tugas": 0.15, "kuis": 0.25, "uts": 0.30, "uas": 0.30 }
+    },
+    "kimia": {
+      "name": "Kimia",
+      "short": "Kimia",
+      "substat": "IQ",
+      "sks": 3,
+      "weights": { "tugas": 0.15, "kuis": 0.25, "uts": 0.30, "uas": 0.30 }
+    },
+    "bindo": {
+      "name": "Bahasa Indonesia",
+      "short": "B. Indo",
+      "substat": "EQ",
+      "sks": 2,
+      "weights": { "tugas": 0.30, "uts": 0.30, "tubes": 0.40 }
+    },
+    "bing": {
+      "name": "Bahasa Inggris",
+      "short": "B. Inggris",
+      "substat": "EQ",
+      "sks": 2,
+      "weights": { "tugas": 0.30, "uts": 0.30, "tubes": 0.40 }
+    },
+    "pkn": {
+      "name": "PKN",
+      "short": "PKN",
+      "substat": "SQ",
+      "sks": 2,
+      "weights": { "tugas": 0.30, "uts": 0.30, "tubes": 0.40 }
+    },
+    "agama": {
+      "name": "Agama",
+      "short": "Agama",
+      "substat": "SQ",
+      "sks": 2,
+      "weights": { "tugas": 0.30, "uts": 0.30, "tubes": 0.40 }
+    },
+    "lab_fisika": {
+      "name": "Lab Fisika",
+      "short": "Lab Fis",
+      "substat": "LAB",
+      "sks": 1,
+      "weights": { "tugas": 1.0 }
+    },
+    "lab_kimia": {
+      "name": "Lab Kimia",
+      "short": "Lab Kim",
+      "substat": "LAB",
+      "sks": 1,
+      "weights": { "tugas": 1.0 }
+    }
+  },
+  "skills": {
+    "stamina": {
+      "name": "Stamina (Energy)",
+      "tiers": [
+        { "cost": 150, "desc": "Pengurangan Energy saat belajar/tugas turun dari -10 jadi -9 / JD." },
+        { "cost": 300, "desc": "Pemulihan Energy saat Tidur naik dari +12 jadi +14 / JD." },
+        { "cost": 500, "desc": "Batas kritis Energy turun dari < 10 jadi < 5 (tahan begadang)." }
+      ]
+    },
+    "mindfulness": {
+      "name": "Mindfulness (Sanity)",
+      "tiers": [
+        { "cost": 150, "desc": "Pengurangan Sanity saat aktivitas turun dari -5 jadi -4 / JD." },
+        { "cost": 300, "desc": "Pemulihan Sanity saat Istirahat naik dari +10 jadi +13 / JD." },
+        { "cost": 500, "desc": "Penalti Lelah (60-41) ke Focus turun dari -5 jadi -2 / JD." }
+      ]
+    },
+    "deep_work": {
+      "name": "Deep Work (Focus)",
+      "tiers": [
+        { "cost": 150, "desc": "Perolehan Sub-Stat saat Belajar naik +15% (+1.15 / JD)." },
+        { "cost": 300, "desc": "Kecepatan progress pengerjaan tugas naik +20%." },
+        { "cost": 500, "desc": "Syarat kondisi Prima turun dari > 80 jadi > 70." }
+      ]
+    },
+    "akademik": {
+      "name": "Akademik & Relasi",
+      "tiers": [
+        { "cost": 200, "desc": "Mengurangi debuff kesulitan mingguan sebesar 5%." },
+        { "cost": 450, "desc": "Kisi-Kisi Ujian: +5 poin langsung pada nilai akhir UTS & UAS." }
+      ]
+    }
+  },
+  "meta_upgrades": {
+    "bekal_xp": {
+      "name": "Catatan Kakak Tingkat",
+      "max_level": 3,
+      "base_cost": 2,
+      "desc": "Mulai semester baru dengan +75 Global XP per level."
+    },
+    "mental_baja": {
+      "name": "Mental Semester Lalu",
+      "max_level": 3,
+      "base_cost": 2,
+      "desc": "Mulai dengan +4 semua Sub-Stat (IQ, EQ, SQ, Lab) per level."
+    },
+    "fokus_tenang": {
+      "name": "Headphone Peredam Bising",
+      "max_level": 3,
+      "base_cost": 3,
+      "desc": "Mengurangi dampak negatif event acak Chaotic Noise sebesar 20% per level."
+    }
+  },
+  "chaotic_events": [
+    {
+      "title": "Wi-Fi Kos Mati Mendadak",
+      "desc": "Referensi jurnal gagal terbuka sejam penuh, kepala mulai panas.",
+      "d_energy": 0.0, "d_sanity": -8.0, "d_focus": -10.0, "negative": true
+    },
+    {
+      "title": "Grup Tubes Sunyi Senyap",
+      "desc": "Chat 'Bagian kalian gimana?' cuma centang dua abu-abu.",
+      "d_energy": 0.0, "d_sanity": -10.0, "d_focus": -6.0, "negative": true
+    },
+    {
+      "title": "Hujan Deras Saat Berangkat",
+      "desc": "Sepatu basah kuyup sampai kelas, badan kedinginan.",
+      "d_energy": -10.0, "d_sanity": -6.0, "d_focus": 0.0, "negative": true
+    },
+    {
+      "title": "Tetangga Kos Karaoke Tengah Malam",
+      "desc": "Lagu galau fals menembus tembok tipis kos.",
+      "d_energy": -6.0, "d_sanity": -6.0, "d_focus": -10.0, "negative": true
+    },
+    {
+      "title": "Traktiran Nasi Goreng Senior",
+      "desc": "I LOVE NASGOR! Perut kenyang, hati langsung cerah.",
+      "d_energy": 10.0, "d_sanity": 10.0, "d_focus": 6.0, "negative": false
+    },
+    {
+      "title": "Tips Praktikum dari Kak Nadia",
+      "desc": "Kak Nadia membocorkan format laporan yang rapi dan hemat waktu.",
+      "d_energy": 0.0, "d_sanity": 6.0, "d_focus": 10.0, "negative": false
+    }
+  ]
+}
